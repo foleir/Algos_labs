@@ -1,0 +1,10 @@
+=== Running Tests ===
+[FAIL] a.exe -m 10 5
+[FAIL] a.exe -m 10 3
+[FAIL] a.exe -m 10 0
+[FAIL] a.exe -m 10 3.5
+[FAIL] a.exe -t 0.0001 3 4 5
+[FAIL] a.exe -t 0.0001 2 2 5
+[FAIL] a.exe -q 0.0001 1 2 1
+
+Result: 0/7 tests passed.
